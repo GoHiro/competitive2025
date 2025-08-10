@@ -1,0 +1,15 @@
+# .gitignore
+node_modules/
+ac-library/
+
+*.log
+.env
+a.out
+in.txt
+out.txt
+build
+
+*.html
+!tools/*.html
+tools/ac-library.zip
+__pycache__
